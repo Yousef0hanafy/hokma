@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#1F4E79">
+  <title>الحوكمة في التعليم الإلكتروني — الفصل الأول</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header: course title + progress -->
+  <header class="lms-header" role="banner">
+    <div class="header-inner">
+      <div class="course-meta">
+        <span class="course-badge">SCORM 1.2</span>
+        <span class="course-title" id="course-title">الحوكمة في التعليم الإلكتروني — الفصل الأول</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+      <div class="progress-text">
+        <span id="screen-indicator">1 / 8</span>
+        <span class="dot-sep">·</span>
+        <span id="score-display"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main screen container -->
+  <main class="lms-main" id="screen-container" role="main" aria-live="polite">
+    <!-- Dynamic content rendered by app.js -->
+  </main>
+
+  <!-- Bottom navigation -->
+  <nav class="lms-nav" role="navigation" aria-label="تنقل الدورة">
+    <button id="prev-btn" class="nav-btn nav-prev" type="button" aria-label="الشاشة السابقة">
+      <span class="nav-arrow">→</span>
+      <span class="nav-label">السابق</span>
+    </button>
+    <div class="nav-dots" id="nav-dots" aria-hidden="true"></div>
+    <button id="next-btn" class="nav-btn nav-next" type="button" aria-label="الشاشة التالية">
+      <span class="nav-label">التالي</span>
+      <span class="nav-arrow">←</span>
+    </button>
+  </nav>
+
+  <!-- Toast for feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/scorm-api.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
